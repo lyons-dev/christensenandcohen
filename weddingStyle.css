@@ -1,0 +1,106 @@
+body {
+    font-family: Brush Script MT, Brush Script Std, cursive;
+    background-color: mistyrose;
+}
+
+header{
+    text-align: center;
+    background-color: rgb(157, 255, 49);
+    color: white;
+    padding: 10px;
+}
+
+.smallHead{
+    background-color: rgb(143, 195, 0);
+    color: black;
+    padding: 7px;
+    text-align: left;
+    font-size: large;
+}
+#welcome {
+    padding: 7px;
+    background-color: green;
+    position: absolute;
+    left: 60%;
+}
+#lefty{
+    float: left;
+}
+#righty {
+    float: right;
+}
+
+.hob{
+    width: 45%;
+    padding-top: 2px;
+    margin-top: 5%;
+}
+.hover{
+    padding-top: 10px;
+    margin: 5px 6px;
+}
+#whitespace {
+    color: white;
+}
+
+#pic {
+    margin-left: 3%;
+    float: left;
+    width: 23%;
+}
+
+#side {
+    float: right;
+    width: 70%;
+}
+
+#about {
+    margin-bottom: 10px;
+}
+
+#quote {
+    font-size: smaller;
+}
+.info {
+    font-size: larger; 
+    padding: 3%;
+    max-width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h2 {
+    text-decoration: underline;
+}
+h1{
+    margin: 0;
+}
+nav{
+    text-align: center;
+    padding: 15px;
+}
+a{
+    font-size: 20px;
+    padding: 7px;
+    border-radius: 5px;
+    color: orange;
+}
+a:hover{
+    color: orangered;
+    cursor: pointer;
+}
+div{
+    border: 1px solid maroon;
+    border-radius: 10px;
+    background-color: deeppink;
+}
+footer{
+    text-align: center;
+}
+th,td{
+    border: 1px solid black;
+    padding: 5px;
+}
+table{
+    border-collapse: collapse;
+}

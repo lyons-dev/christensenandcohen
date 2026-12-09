@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>RSVP</title>
+        <link rel="stylesheet" href="weddingStyle.css"></head>
+    <body>
+        <header class = "smallHead">
+            Christensen & Cohen Wedding
+            </header>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="rsvp.html">RSVP</a>
+            <a href="registry.html">Registry</a>
+            <a href="faqs.html">FAQs</a>
+        </nav>
+        <span style="position: absolute; right: 0%;">
+            <svg height ="200" width="300">
+                <polygon points="100,10 40,198 190,78 10,78 160,198"
+                style="fill:chocolate;stroke:maroon;stroke-width:3;" />
+            </svg>
+        </span>
+        <div style= "text-align: center;" class= "info">
+            <p style="font-size:xx-large;">We're so happy to have you!</p>
+            <p style="text-decoration: underline;">RSVP</p>
+            <form id="rsvp-form">
+                <label for="guest-name">Your name:</label>
+                <input type="text" id="guest-name" name="guestName" readonly><br><br>
+                <h3>Will you be able to attend?</h3>
+                Yes <input type="radio" name="attendance" value="yes" required>
+                No <input type="radio" name="attendance" value="no"><br><br>
+                <h3>If offered, will you be bringing a plus one?</h3>
+                Yes <input type="radio" name="guest" value="yes" required>
+                No <input type="radio" name="guest" value="no"><br><br>
+                <h3>Do you (or your plus one) have any dietary restrictions?</h3>
+                Vegan <input type="checkbox" id="vegan" value="Vegan">
+                Vegetarian <input type="checkbox" id="vegetarian" value="Vegetarian">
+                Gluten-Free <input type="checkbox" id="gluten-free" value="Gluten-Free">
+                Nut Allergy <input type="checkbox" id="nut-allergy" value="Nut Allergy"><br><br>
+                <h3>Lastly, please feel free to add (1) song request!</h3>
+                Song Name: <input type="text" id="song">
+                Artist: <input type="text" id="artist"><br><br>
+                <input type="submit" value="RSVP">
+            </form>
+            <p id="rsvp-status" role="status" aria-live="polite"></p>
+        </div>
+        <span style="position: absolute; left: 0%;">
+            <svg height ="200" width="300">
+                <polygon points="100,10 40,198 190,78 10,78 160,198"
+                style="fill:green;stroke:goldenrod;stroke-width:3;" />
+            </svg>
+        </span>
+        <script src="rsvp.js"></script>
+    </body>
+</html>
